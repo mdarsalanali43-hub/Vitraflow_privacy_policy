@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — VitraFlow – Color Sort Puzzle</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --text: #162032;
+      --muted: #4b5a73;
+      --border: #dce4f0;
+      --accent: #0b7285;
+      --accent-soft: #e6f4f7;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --surface: #121c2e;
+        --text: #e8eef7;
+        --muted: #a6b4cb;
+        --border: #24324a;
+        --accent: #4dd0e1;
+        --accent-soft: #132d3b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.68;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem 2.25rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-top: 0.6rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 0.15rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    h2 {
+      margin-top: 2rem;
+      margin-bottom: 0.65rem;
+      font-size: 1.25rem;
+      color: var(--text);
+    }
+
+    h3 {
+      margin-top: 1.2rem;
+      margin-bottom: 0.4rem;
+      font-size: 1.04rem;
+    }
+
+    p {
+      margin: 0.6rem 0;
+    }
+
+    ul {
+      margin: 0.5rem 0 0.9rem;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin: 0.35rem 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 0.1rem 0.35rem;
+      border-radius: 5px;
+      background: var(--accent-soft);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.9rem 0 1.2rem;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.35rem 1.15rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Google Play Privacy Policy</span>
+      <h1>Privacy Policy for VitraFlow – Color Sort Puzzle</h1>
+      <div class="meta">
+        <span><strong>Developer:</strong> Arsalan Games Studio</span>
+        <span><strong>Package Name:</strong> <code>com.arsalangames.studio</code></span>
+        <span><strong>Effective Date:</strong> December 17, 2026</span>
+      </div>
+    </header>
+
+    <p>
+      This Privacy Policy explains how <strong>Arsalan Games Studio</strong> ("we", "our", or "us") handles
+      information when you use the mobile application <strong>VitraFlow – Color Sort Puzzle</strong>
+      ("VitraFlow", package <code>com.arsalangames.studio</code>).
+    </p>
+    <p>
+      VitraFlow is an offline-first puzzle game. We do not operate user accounts, login systems, or remote game
+      servers, and we do not sell your personal information.
+    </p>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>
+      VitraFlow stores game settings and progress locally on your device using Android Jetpack DataStore Preferences
+      so your game works fully offline. This locally stored information includes:
+    </p>
+    <ul>
+      <li><strong>Player Display Name &amp; Onboarding Status:</strong> The nickname you enter for your local profile and local Practice Leaderboard (which uses simulated players and does not upload scores or names to our servers).</li>
+      <li><strong>Gameplay Progress:</strong> Unlocked levels, level completion records (stars, best move counts, best scores), in-progress puzzle board state, daily challenge completion dates, and daily login reward streaks.</li>
+      <li><strong>Virtual Economy &amp; Cosmetics:</strong> Virtual coin balance, owned and equipped cosmetic shop items (virtual gameplay coins only; VitraFlow has no real-money in-app purchases), and daily rewarded-ad cooldown/limit counters.</li>
+      <li><strong>App Preferences:</strong> Sound effects and haptic vibration toggles, plus a random local seed used to generate simulated leaderboard rankings on-device.</li>
+    </ul>
+    <p>
+      This local data stays on your device and is not transmitted to Arsalan Games Studio. If Android device backup
+      is enabled on your phone, Android Auto Backup (<code>allowBackup</code>) may back up or transfer your local
+      <code>datastore</code> preferences through your personal Google Android Backup settings.
+    </p>
+
+    <h2>2. Third-Party Advertising &amp; Consent Services (Google AdMob &amp; UMP)</h2>
+    <p>
+      When your device is connected to the internet, VitraFlow uses <strong>Google AdMob</strong> and the
+      <strong>Google User Messaging Platform (UMP)</strong> to display advertisements (home screen banners,
+      infrequent interstitial ads after every third completed level, and optional user-initiated rewarded video ads)
+      and to manage regional privacy consent.
+    </p>
+    <p>
+      Before initializing Google Mobile Ads or requesting ads, VitraFlow invokes Google UMP to check whether
+      consent is required under applicable laws (such as GDPR in the EEA/UK or applicable US state privacy laws).
+      If you are offline or have not granted required consent, VitraFlow runs safely without loading or showing ads.
+    </p>
+    <p>
+      When ads are enabled and permitted, Google and its advertising partners may automatically collect and process
+      the following categories of data:
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Data Category</th>
+          <th>Purpose</th>
+          <th>Collected / Processed By</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Device &amp; Advertising Identifiers (e.g., Google Advertising ID)</td>
+          <td>Ad serving, frequency capping, ad personalization (where consented), and fraud prevention</td>
+          <td>Google AdMob / Google UMP</td>
+        </tr>
+        <tr>
+          <td>IP Address &amp; Approximate Location (derived from IP)</td>
+          <td>Regional consent determination, ad delivery, localization, and security/fraud detection</td>
+          <td>Google AdMob / Google UMP</td>
+        </tr>
+        <tr>
+          <td>App &amp; Ad Interaction Data (impressions, clicks, rewarded ad completions)</td>
+          <td>Measuring ad performance, verifying rewarded ad completion, and preventing ad abuse</td>
+          <td>Google AdMob</td>
+        </tr>
+        <tr>
+          <td>Diagnostics &amp; Device Information (OS version, device model, SDK crash/performance logs)</td>
+          <td>Maintaining SDK stability, compatibility, and ad reliability</td>
+          <td>Google AdMob / Google UMP</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      For more details on how Google processes data in apps using AdMob and UMP, please review:
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
+      <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob &amp; AdSense Privacy Disclosures</a></li>
+    </ul>
+
+    <h2>3. App Permissions</h2>
+    <p>VitraFlow requests only the minimum Android permissions needed for core gameplay and optional ad delivery:</p>
+    <ul>
+      <li><code>INTERNET</code> — Used to request and display Google AdMob ads and Google UMP consent dialogs when online.</li>
+      <li><code>ACCESS_NETWORK_STATE</code> — Used to check whether the device is online before attempting to load ads.</li>
+      <li><code>VIBRATE</code> — Used locally for optional tactile haptic feedback during gameplay (can be disabled anytime in Settings).</li>
+    </ul>
+
+    <h2>4. Invite Friends (Android Native Sharesheet)</h2>
+    <p>
+      If you tap <strong>Invite Friends</strong>, VitraFlow opens your device's native Android Sharesheet
+      (<code>ACTION_SEND</code>) with a plain-text invitation message so you can share via an app of your choice.
+      VitraFlow does not read your contacts, social accounts, or messages, and does not perform referral tracking.
+    </p>
+
+    <h2>5. Data Retention &amp; How to Delete Your Data</h2>
+    <ul>
+      <li><strong>Local Game Data:</strong> Retained on your device until you clear the app's storage in Android
+        (<em>Settings &rarr; Apps &rarr; VitraFlow &rarr; Storage &rarr; Clear storage</em>) or uninstall the app.
+        If you use Android Cloud Backup, you can also manage or remove app backup data in your Google Account /
+        device backup settings.</li>
+      <li><strong>Advertising &amp; Consent Data:</strong> Processed by Google in accordance with Google's retention
+        policies. You can reset or delete your Google Advertising ID or opt out of personalized advertising anytime
+        in your Android device settings (<em>Settings &rarr; Google &rarr; Ads</em> or <em>Privacy &rarr; Ads</em>)
+        and via <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</li>
+    </ul>
+
+    <h2>6. Your Privacy Choices &amp; Regional Rights (EEA, UK, US States &amp; Others)</h2>
+    <p>
+      Depending on your location, you may have rights to access, delete, restrict, or object to certain processing
+      of your personal data, or to withdraw consent for personalized advertising:
+    </p>
+    <ul>
+      <li><strong>In-App Consent Settings:</strong> Where required by regional privacy laws, you can review or update
+        your ad consent preferences anytime inside VitraFlow via <strong>Settings &rarr; Ad Privacy Settings</strong>.</li>
+      <li><strong>Device-Level Ad Controls:</strong> You can limit ad tracking or delete/reset your Advertising ID
+        through your Android system settings at any time.</li>
+      <li><strong>No Account Required:</strong> Because we do not collect account profiles or store personal data on
+        our own servers, clearing app storage or uninstalling VitraFlow permanently removes your local player data.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      VitraFlow is a general-audience puzzle game and is not directed to children under the age of 13 (or the
+      applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information
+      from children. VitraFlow configures Google Mobile Ads with a family-safe maximum ad content rating
+      (<code>G</code>) and respects regional User Messaging Platform consent settings.
+    </p>
+    <p>
+      If you are a parent or guardian and believe a child has provided personal data in connection with the app,
+      please contact us using the email below so we can assist promptly.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app updates, SDK changes, or legal
+      requirements. Any changes will be posted on this page with an updated Effective Date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions, privacy requests, or concerns about this Privacy Policy or VitraFlow, please contact:
+    </p>
+    <ul>
+      <li><strong>Developer:</strong> Arsalan Games Studio</li>
+      <li><strong>Application:</strong> VitraFlow – Color Sort Puzzle (<code>com.arsalangames.studio</code>)</li>
+      <!-- Update this email to match your active Google Play Console developer support email if different. -->
+      <li><strong>Email:</strong> <a href="mailto:mdarsalanali43@gmail.com">mdarsalanali43@gmail.com</a></li>
+    </ul>
+
+    <footer>
+      &copy; 2026 Arsalan Games Studio. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
